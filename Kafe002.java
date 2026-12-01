@@ -1,8 +1,7 @@
 public class Kafe002 {
     class Kafe02 {
     public static void main(String[] args) {
-        Menu("Andi", true);
-    }
+      Menu("Andi", true);    }
     public static void Menu(String namaPelanggan, boolean isMember) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
         if (isMember) {
